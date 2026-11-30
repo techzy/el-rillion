@@ -3,6 +3,7 @@ import { JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { AuthProvider } from "@/components/AuthProvider";
 import { Header } from "@/components/Header";
+import { Analytics } from "@vercel/analytics/next";
 
 const mono = JetBrains_Mono({ subsets: ["latin", "latin-ext", "greek"], variable: "--font-mono", display: "swap" });
 
@@ -36,6 +37,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </div>
           </footer>
         </AuthProvider>
+        <Analytics />
       </body>
     </html>
   );
